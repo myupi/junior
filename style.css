@@ -1,0 +1,27 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.rasm {
+  background-image: url(https://i.ytimg.com/vi/pKvtwdpfnE4/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLBOAM402cQwL8kzHxaiUHRGjAiHCw);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  height: 400px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: flex-end;
+}
+
+p {
+  width: 50%;
+  color: white;
+  text-align: end;
+}
+
+span {
+  color: red;
+}
